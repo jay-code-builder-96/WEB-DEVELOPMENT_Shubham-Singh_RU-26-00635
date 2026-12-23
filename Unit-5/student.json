@@ -1,0 +1,10 @@
+{
+  "name": "Shubham Singh",
+  "about": "I am a Bachelor of Technology student in Computer Science and Engineering at Rungta International Skills University, Bhilai. I enjoy programming and building websites.",
+  "education": [
+    { "title": "B.Tech in Computer Science and Engineering", "place": "Rungta International Skills University, Bhilai" },
+    { "title": "Higher Secondary Education", "place": "Dashmesh Public School" },
+    { "title": "Secondary Education", "place": "Vianney English Medium School" }
+  ],
+  "skills": ["Python", "HTML", "CSS", "JavaScript", "C++"]
+}
