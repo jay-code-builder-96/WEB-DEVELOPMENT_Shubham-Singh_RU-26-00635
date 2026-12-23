@@ -1,1 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>TechFest 2027 Registration</h1>
+    <p>Our annual college technical festival with coding, design and robotics events. Register below.</p>
+    <p id="success">Registration submitted successfully!</p>
 
+    <form action="#success" method="get">
+      <label for="name">Participant Name</label>
+      <input type="text" id="name" name="name" minlength="3" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone Number (10 digits)</label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="dob" max="2012-12-31" required>
+
+      <label for="category">Event Category</label>
+      <select id="category" name="category" required>
+        <option value="">-- Select --</option>
+        <option>Coding Contest</option>
+        <option>Web Design</option>
+        <option>Robotics</option>
+        <option>Technical Quiz</option>
+      </select>
+
+      <label class="check">
+        <input type="checkbox" name="terms" required> I accept the event terms and conditions
+      </label>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </main>
+</body>
+</html>
