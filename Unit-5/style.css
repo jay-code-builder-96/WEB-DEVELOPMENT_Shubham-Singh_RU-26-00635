@@ -1,0 +1,41 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+body { font-family: "Segoe UI", Arial, sans-serif; line-height: 1.7; color: #3a3a42; background: #f7f4ee; }
+h1, h2, h3, nav strong { font-family: Georgia, "Times New Roman", serif; font-weight: normal; }
+
+nav { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; justify-content: space-between;
+      gap: 8px; padding: 16px 8%; background: #111827; color: #c9a96a; border-bottom: 1px solid #c9a96a; }
+nav a { color: #e8e2d6; text-decoration: none; margin-left: 4px; margin-right: 18px;
+        font-size: 13px; letter-spacing: 2px; text-transform: uppercase; }
+nav a:hover { color: #c9a96a; }
+
+header { text-align: center; padding: 70px 16px; color: #f7f4ee;
+         background: linear-gradient(160deg, #111827, #1f2a44); }
+header img { width: 170px; height: 170px; border-radius: 50%; object-fit: cover;
+             border: 2px solid #c9a96a; padding: 6px; }
+header h1 { margin-top: 18px; font-size: clamp(2rem, 6vw, 3.2rem); letter-spacing: 2px; }
+header p { color: #c9a96a; letter-spacing: 1px; }
+
+.btn { display: inline-block; margin: 18px 8px 0; padding: 11px 28px; border: 1px solid #c9a96a;
+       color: #9a7b3f; text-decoration: none; overflow-wrap: anywhere; transition: background .3s, color .3s; }
+header .btn { color: #c9a96a; }
+.btn:hover, header .btn:hover { background: #c9a96a; color: #111827; }
+
+main { max-width: 860px; margin: auto; padding: 24px 16px; }
+section { margin: 28px 0; padding: 36px; background: #fff; border: 1px solid #e5dccb;
+          box-shadow: 0 10px 30px rgba(17, 24, 39, .06); }
+h2 { margin-bottom: 20px; font-size: 1.7rem; color: #111827; text-align: center; }
+h2::after { content: ""; display: block; width: 50px; height: 2px; margin: 8px auto 0; background: #c9a96a; }
+#contact { text-align: center; }
+
+.grid { display: grid; gap: 16px; }
+article { padding: 8px 22px; border-left: 2px solid #c9a96a; transition: background .3s; }
+article:hover { background: #faf7f1; }
+h3 { color: #1f2a44; font-size: 1.15rem; }
+article p { color: #777; }
+
+#skillList { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; list-style: none; }
+#skillList li { padding: 8px 24px; border: 1px solid #c9a96a; color: #1f2a44; letter-spacing: 1px; }
+#skillList li:hover { background: #111827; color: #c9a96a; }
+
+footer { text-align: center; padding: 22px; font-size: 13px; color: #c9a96a; background: #111827; }
