@@ -1,6 +1,19 @@
-body { font-family: Arial, sans-serif; background: #111827; display: flex; justify-content: center; padding: 40px 16px; }
-.calc { width: 100%; max-width: 320px; background: #fff; padding: 24px; border-radius: 12px; }
-input { width: 100%; box-sizing: border-box; padding: 10px; margin: 4px 0 12px; }
-.buttons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
-button { padding: 12px; font-size: 20px; border: 0; border-radius: 6px; background: #2563eb; color: #fff; cursor: pointer; }
-#result { font-size: 18px; font-weight: bold; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 16px;
+       font-family: "Segoe UI", Arial, sans-serif; background: linear-gradient(160deg, #111827, #1f2a44); }
+.calc { width: 100%; max-width: 360px; padding: 32px; background: #f7f4ee; border: 1px solid #c9a96a;
+        border-radius: 18px; box-shadow: 0 20px 45px rgba(0, 0, 0, .4); }
+h1 { margin-bottom: 18px; font-family: Georgia, serif; font-weight: normal; text-align: center; color: #111827; }
+#result { min-height: 72px; display: flex; justify-content: center; align-items: center; margin-bottom: 18px;
+          padding: 14px; border-radius: 10px; background: #111827; color: #c9a96a; font-size: 20px;
+          text-align: center; overflow-wrap: anywhere; }
+#result.error { color: #fca5a5; }
+label { font-size: 13px; color: #555; }
+input { width: 100%; margin: 4px 0 14px; padding: 12px; font-size: 16px; border: 1px solid #d6cbb5; border-radius: 8px; }
+input:focus { outline: 2px solid #c9a96a; }
+.buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+button { padding: 13px; font-size: 15px; cursor: pointer; color: #f7f4ee; background: #1f2a44;
+         border: 1px solid #1f2a44; border-radius: 8px; transition: transform .2s, background .2s; }
+button:hover { transform: translateY(-2px); background: #9a7b3f; }
+#clear { width: 100%; margin-top: 10px; color: #111827; background: transparent; border-color: #c9a96a; }
+#clear:hover { background: #c9a96a; }
